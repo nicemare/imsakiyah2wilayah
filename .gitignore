@@ -1,0 +1,27 @@
+# Node
+bot/node_modules/
+bot/package-lock.json
+
+# Auth session (sensitive!)
+data/auth/
+
+# Runtime files (auto-generated)
+data/qr.txt
+data/status.json
+data/logs.json
+data/groups.json
+
+# Keep these (config & schedules)
+!data/config.json
+!data/schedules.json
+!data/.htaccess
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace

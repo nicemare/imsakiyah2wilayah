@@ -1,0 +1,9 @@
+{
+    "prefix": "!",
+    "ownerNumber": "",
+    "autoReply": true,
+    "broadcastDaily": false,
+    "broadcastTime": "04:00",
+    "defaultCity": "1423",
+    "botName": "Imsyak Bot"
+}

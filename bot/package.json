@@ -1,0 +1,32 @@
+{
+    "name": "imsyak-wa-bot",
+    "version": "1.0.0",
+    "description": "WhatsApp Bot Jadwal Sholat & Imsak - Powered by Baileys",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js",
+        "install:prod": "npm install --production --omit=dev"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "keywords": [
+        "whatsapp-bot",
+        "jadwal-sholat",
+        "imsak",
+        "baileys",
+        "indonesia"
+    ],
+    "dependencies": {
+        "@whiskeysockets/baileys": "^6.7.0",
+        "@hapi/boom": "^10.0.1",
+        "axios": "^1.6.0",
+        "node-cron": "^3.0.3",
+        "pino": "^8.17.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}
